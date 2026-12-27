@@ -6,8 +6,6 @@ local startup_dir = '/home/bella'
 config.default_domain = 'WSL:Ubuntu'
 
 config.keys = {
-  -- Disable bracketed paste mode
-  { key = 'v', mods = 'CTRL', action = wezterm.action.PasteFrom 'Clipboard' },
   {
     key = 't',
     mods = 'CTRL|SHIFT',
