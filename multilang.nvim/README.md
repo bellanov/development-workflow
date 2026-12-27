@@ -14,7 +14,7 @@ Install these on your `PATH`:
 
 ```lua
 {
-  dir = "/root/multilang.nvim",  -- or your git repo, e.g. "you/multilang.nvim"
+  dir = vim.fn.expand("~/neovim/multilang.nvim"),  -- path to this repo's clone
   config = function()
     require("multilang").setup({ lsp = true })
   end,
