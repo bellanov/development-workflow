@@ -36,13 +36,29 @@ set -g @plugin 'tmux-plugins/tmux-continuum'
 
 This loads popular tmux plugins.
 
-## Prefix Key
+## Sessions
 
-The default prefix key for tmux is `Ctrl + b`. Various commands are available using this as the base.
+`tmux` organizes workspaces into sessions → windows → panes. Most keyboard shortcuts use the default prefix key (Ctrl + b, released), then a command key:
 
-```sh
-# Start tmux session
+- `tmux new -s work` — Start a named session
+- `tmux ls` — List active sessions
+- `tmux attach -t work` (or `tmux a`) — Reattach to a session
+- `Ctrl+b`, then `d` — Detach and leave processes running
+- `tmux kill-session -t work` — Close a session
 
-# Install plugins
-Ctrl + b => I
-```
+## Windows
+
+- `Ctrl+b`, then `c` — Create a window
+- `Ctrl+b`, then `n` / `p` — Next / previous window
+- `Ctrl+b`, then `0`–`9` — Jump to a window by number
+- `Ctrl+b`, then `,` — Rename the current window
+- `Ctrl+b`, then `w` — Pick a window/session from a tree
+
+## Panes
+
+- `Ctrl+b`, then `%` — Split left/right
+- `Ctrl+b`, then `"` — Split top/bottom
+- `Ctrl+b`, then `←` / `↓` / `↑` / `→` (or `o`) — Move between panes
+- `Ctrl+b`, then `z` — Toggle full-screen zoom on a pane
+- `Ctrl+b`, then `x` — Close a pane
+- `Ctrl+b`, then `[` — Enter copy/scroll mode (`q` to exit)

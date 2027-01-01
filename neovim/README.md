@@ -1,4 +1,4 @@
-# multilang.nvim
+# neovim Configuration & Usage
 
 Starter Neovim plugin for Python, TypeScript, and Terraform. Requires Neovim 0.11+.
 
@@ -25,3 +25,7 @@ Install these on your `PATH`:
 
 - `lua/multilang/init.lua`: server definitions and `setup()`
 - `ftplugin/<filetype>.lua`: per-language buffer options
+
+## Tutorial
+
+A tutorial detailing neovim usage is available within the `TUTORIAL.md` file.
