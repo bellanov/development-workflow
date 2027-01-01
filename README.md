@@ -20,7 +20,7 @@ mdcat README.md
 
 ## Subdirectories
 
-- `nvim/` — Neovim configuration, including the Lua plugin setup,
+- `neovim/` — Neovim configuration, including the Lua plugin setup,
   filetype-specific settings, and usage tutorial.
 - `tmux/` — tmux configuration and documentation for sessions, windows,
   panes, and plugins.
