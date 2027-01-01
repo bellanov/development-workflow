@@ -6,7 +6,7 @@
 $ git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 ```
 
-2. Add TPM to your `~/.timux.conf`:
+2. Add TPM to your `~/.tmux.conf`:
 
 ```sh
 # List of plugins
@@ -34,7 +34,7 @@ set -g @plugin 'tmux-plugins/tmux-resurrect'
 set -g @plugin 'tmux-plugins/tmux-continuum'
 ```
 
-This loads popular tmux plugins.
+After adding the plugins, reload `~/.tmux.conf`, then press `Ctrl+b`, followed by capital `I`, to download and load them with TPM.
 
 ## Sessions
 
