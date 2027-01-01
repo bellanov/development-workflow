@@ -25,6 +25,7 @@
   ```
 
 - `terraform-ls` installed and available on `PATH`.
+- Copy `neovim/init.lua` and `neovim/lazy-lock.json` to `~/.config/nvim/`.
 - Copy `neovim/multilang.nvim` to `~/neovim/multilang.nvim`, as described in
   the [Neovim installation instructions](neovim/README.md).
 
