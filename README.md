@@ -1,22 +1,8 @@
 # neovim
 neovim configuration.
 
-## Dependencies
-
-Install [`mdcat`](https://github.com/swsnr/mdcat) to view Markdown files in
-the terminal:
-
-```sh
-sudo apt update
-sudo apt install cargo pkg-config libssl-dev
-cargo install mdcat
-```
-
-Then render a Markdown file with:
-
-```sh
-mdcat README.md
-```
+See [DEPENDENCIES.md](DEPENDENCIES.md) for required tools and installation
+instructions.
 
 ## Subdirectories
 
