@@ -38,7 +38,9 @@
 - GitHub Copilot CLI installed.
 - An authenticated GitHub account with access to the GitHub MCP `projects`
   toolset.
-- The project skill files under `copilot/skills/` available to Copilot.
+- Copy the skill directory from `copilot/skills/` into `~/.copilot/skills/`.
+- Merge the desired settings from `copilot/settings.json` into
+  `~/.copilot/settings.json` so the CLI loads them.
 
 ## Terminal file browsing
 
