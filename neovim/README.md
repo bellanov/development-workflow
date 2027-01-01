@@ -6,6 +6,6 @@ From the repository root, copy the configuration and plugin to their expected lo
 
 ```sh
 mkdir -p ~/.config/nvim ~/neovim
-cp neovim/init.lua ~/.config/nvim/
+cp neovim/init.lua neovim/lazy-lock.json ~/.config/nvim/
 cp -R neovim/multilang.nvim ~/neovim/
 ```
