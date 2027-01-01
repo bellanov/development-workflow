@@ -6,6 +6,7 @@ instructions.
 
 ## Subdirectories
 
+- `copilot/` — Copilot CLI settings and reusable skills for GitHub workflows.
 - `neovim/` — Neovim configuration, including the Lua plugin setup,
   filetype-specific settings, and usage tutorial.
 - `tmux/` — tmux configuration and documentation for sessions, windows,

@@ -40,6 +40,28 @@
   toolset.
 - The project skill files under `copilot/skills/` available to Copilot.
 
+## Terminal file browsing
+
+Install `fd-find`, `fzf`, `bat`, and Neovim:
+
+```sh
+sudo apt install fd-find fzf bat neovim
+```
+
+On Debian and Ubuntu, these tools may be available as `fdfind` and `batcat`.
+Add this function to `~/.bashrc` or `~/.zshrc`:
+
+```sh
+fb() {
+  local file
+  file=$(fdfind --type f | fzf --preview 'batcat --color=always --line-range=:200 {}')
+  [ -n "$file" ] && nvim "$file"
+}
+```
+
+Reload the shell with `source ~/.bashrc`, then run `fb` to search for a file,
+preview it, and open the selection in Neovim.
+
 ## Markdown rendering
 
 Install [`mdcat`](https://github.com/swsnr/mdcat) to view Markdown files in
