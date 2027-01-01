@@ -25,8 +25,8 @@
   ```
 
 - `terraform-ls` installed and available on `PATH`.
-- The repository cloned so `neovim/multilang.nvim` is available at
-  `~/neovim/multilang.nvim`, as expected by `neovim/init.lua`.
+- Copy `neovim/multilang.nvim` to `~/neovim/multilang.nvim`, as described in
+  the [Neovim installation instructions](neovim/README.md).
 
 ## GitHub CLI
 
