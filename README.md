@@ -1,5 +1,6 @@
-# neovim
-neovim configuration.
+# Development Workflow
+
+Configuration and documentation for development tools.
 
 See [DEPENDENCIES.md](DEPENDENCIES.md) for required tools and installation
 instructions.
