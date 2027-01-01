@@ -9,9 +9,18 @@ vim.opt.number = true
 vim.opt.relativenumber = true
 
 require('lazy').setup({
-  { 'folke/tokyonight.nvim', name = 'tokyonight', config = function()
+  {
+    'folke/tokyonight.nvim',
+    name = 'tokyonight',
+    config = function()
       require('tokyonight').setup({ style = 'night' })
       vim.cmd('colorscheme tokyonight')
-    end
+    end,
+  },
+  {
+    dir = vim.fn.expand("~/neovim/multilang.nvim"),  -- path to this repo's clone
+    config = function()
+      require("multilang").setup({ lsp = true })
+    end,
   },
 })

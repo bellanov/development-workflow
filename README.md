@@ -8,7 +8,7 @@ the terminal:
 
 ```sh
 sudo apt update
-sudo apt install cargo
+sudo apt install cargo pkg-config libssl-dev
 cargo install mdcat
 ```
 

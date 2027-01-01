@@ -6,7 +6,7 @@ Starter Neovim plugin for Python, TypeScript, and Terraform. Requires Neovim 0.1
 
 Install these on your `PATH`:
 
-- Python: `pip install pyright` (provides `pyright-langserver`)
+- Python: `npm install -g pyright` (provides `pyright-langserver`)
 - TypeScript: `npm i -g typescript typescript-language-server`
 - Terraform: install `terraform-ls` from HashiCorp
 
