@@ -8,6 +8,8 @@ local startup_dir = '/home/bella'
 -- Replace with your WSL distribution
 config.default_domain = 'WSL:Ubuntu'
 
+config.color_scheme = 'tokyonight' -- tokyonight | tokyonight_storm | tokyonight_day
+
 config.keys = {
   {
     key = 't',
