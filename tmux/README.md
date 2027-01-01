@@ -6,7 +6,7 @@
 $ git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 ```
 
-2. Add TPM to your `~/.timux.conf`:
+2. Add TPM to your `~/.tmux.conf`:
 
 ```sh
 # List of plugins
