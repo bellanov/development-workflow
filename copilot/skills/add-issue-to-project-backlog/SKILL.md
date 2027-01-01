@@ -20,6 +20,8 @@ Optional inputs:
 
 - Assignee, labels, and milestone.
 - A different backlog status name if the project does not use `Backlog`.
+  Use the supplied name in place of every `Backlog` reference in the workflow,
+  verification, and failure handling below; default to `Backlog` when omitted.
 
 ## Workflow
 
