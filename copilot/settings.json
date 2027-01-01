@@ -1,4 +1,4 @@
 {
-  "githubMCpToolsets": ["projects"],
+  "githubMcpToolsets": ["projects"],
   "storeTokenPlaintext": true
 }
